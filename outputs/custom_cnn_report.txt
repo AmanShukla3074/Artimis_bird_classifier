@@ -1,0 +1,28 @@
+Custom CNN Classification Report
+
+                                 precision    recall  f1-score   support
+
+                 Common-Moorhen     0.9412    0.9143    0.9275        70
+              black_winged_kite     0.9314    0.9406    0.9360       101
+                  brahminy_kite     0.8957    0.9626    0.9279       107
+              brahminy_starling     0.9778    0.9215    0.9488       191
+                   common_crane     0.9186    0.9294    0.9240        85
+              common_kingfisher     0.9703    0.9423    0.9561       104
+               egyptian_vulture     0.8983    0.9138    0.9060        58
+               greater_flamingo     0.8485    0.9545    0.8984        88
+           indian_golden_oriole     0.9756    0.9524    0.9639        84
+                lesser_flamingo     0.9167    0.8953    0.9059        86
+                        mallard     0.8803    0.9124    0.8961       137
+               montagus_harrier     0.7308    0.6552    0.6909        58
+                 pallid_harrier     0.7292    0.7000    0.7143        50
+   pied_kingfisher_ceryle_rudis     0.9804    0.9709    0.9756       103
+sarus_crane_tallest_flying_bird     0.9505    0.9412    0.9458       102
+        shikra_tachyspiza_badia     0.8333    0.9146    0.8721        82
+         short_toed_snake_eagle     0.8889    0.8727    0.8807        55
+                   steppe_eagle     0.9524    0.8451    0.8955        71
+             white_eyed_buzzard     0.8889    0.9474    0.9172        76
+      white_throated_kingfisher     0.9897    0.9796    0.9846        98
+
+                       accuracy                         0.9158      1806
+                      macro avg     0.9049    0.9033    0.9034      1806
+                   weighted avg     0.9169    0.9158    0.9156      1806

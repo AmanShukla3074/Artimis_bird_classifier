@@ -1,0 +1,28 @@
+ResNet-18 (Frozen TL) Classification Report
+
+                                 precision    recall  f1-score   support
+
+                 Common-Moorhen     0.9403    0.9000    0.9197        70
+              black_winged_kite     0.8667    0.7723    0.8168       101
+                  brahminy_kite     0.8087    0.8692    0.8378       107
+              brahminy_starling     0.9399    0.9005    0.9198       191
+                   common_crane     0.8652    0.9059    0.8851        85
+              common_kingfisher     0.9300    0.8942    0.9118       104
+               egyptian_vulture     0.9020    0.7931    0.8440        58
+               greater_flamingo     0.6783    0.8864    0.7685        88
+           indian_golden_oriole     0.9634    0.9405    0.9518        84
+                lesser_flamingo     0.8333    0.6395    0.7237        86
+                        mallard     0.9014    0.9343    0.9176       137
+               montagus_harrier     0.5000    0.3793    0.4314        58
+                 pallid_harrier     0.5577    0.5800    0.5686        50
+   pied_kingfisher_ceryle_rudis     0.9065    0.9417    0.9238       103
+sarus_crane_tallest_flying_bird     0.9388    0.9020    0.9200       102
+        shikra_tachyspiza_badia     0.6577    0.8902    0.7565        82
+         short_toed_snake_eagle     0.6897    0.7273    0.7080        55
+                   steppe_eagle     0.7541    0.6479    0.6970        71
+             white_eyed_buzzard     0.6707    0.7237    0.6962        76
+      white_throated_kingfisher     0.9462    0.8980    0.9215        98
+
+                       accuracy                         0.8328      1806
+                      macro avg     0.8125    0.8063    0.8060      1806
+                   weighted avg     0.8377    0.8328    0.8321      1806

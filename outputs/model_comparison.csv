@@ -1,0 +1,5 @@
+Model,Total Params,Trainable Params,Size (MB),Test Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Train Time (s),Inference (ms/img)
+Custom CNN,1244148,1244148,4.77,0.9158,0.9049,0.9033,0.9034,0.9156,5239.4,0.617
+ResNet-18 (Frozen TL),11186772,10260,42.75,0.8328,0.8125,0.8063,0.806,0.8321,1751.5,0.325
+ResNet-18 (Fine-Tuned),11186772,10503700,42.75,0.943,0.9351,0.9286,0.9308,0.9423,3848.6,0.344
+EfficientNet-B0 (Fine-Tuned),4033168,3724508,15.68,0.9507,0.9415,0.9404,0.9403,0.9503,4016.8,0.53

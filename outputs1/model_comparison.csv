@@ -1,0 +1,5 @@
+Model,Total Params,Trainable Params,Size (MB),Test Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Train Time (s),Inference (ms/img)
+Custom BirdCNN,1244148,1244148,4.77,0.6628,0.6298,0.6328,0.6249,0.6621,2342.1,1.627
+ResNet-18 (Frozen TL),11186772,10260,42.75,0.8267,0.8049,0.797,0.7977,0.8263,501.7,0.34
+ResNet-18 (Fine-Tuned),11186772,10503700,42.75,0.9352,0.9238,0.9186,0.9201,0.9344,914.6,0.343
+EfficientNet-B0 (Fine-Tuned),4033168,3724508,15.68,0.9396,0.9313,0.9281,0.929,0.9393,593.6,0.547

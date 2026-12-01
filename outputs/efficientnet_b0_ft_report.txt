@@ -1,0 +1,28 @@
+EfficientNet-B0 (Fine-Tuned) Classification Report
+
+                                 precision    recall  f1-score   support
+
+                 Common-Moorhen     0.9714    0.9714    0.9714        70
+              black_winged_kite     0.9505    0.9505    0.9505       101
+                  brahminy_kite     0.9541    0.9720    0.9630       107
+              brahminy_starling     0.9789    0.9738    0.9764       191
+                   common_crane     0.9032    0.9882    0.9438        85
+              common_kingfisher     0.9901    0.9615    0.9756       104
+               egyptian_vulture     0.9508    1.0000    0.9748        58
+               greater_flamingo     0.9149    0.9773    0.9451        88
+           indian_golden_oriole     0.9881    0.9881    0.9881        84
+                lesser_flamingo     0.9875    0.9186    0.9518        86
+                        mallard     0.9640    0.9781    0.9710       137
+               montagus_harrier     0.8800    0.7586    0.8148        58
+                 pallid_harrier     0.7500    0.7200    0.7347        50
+   pied_kingfisher_ceryle_rudis     0.9714    0.9903    0.9808       103
+sarus_crane_tallest_flying_bird     0.9894    0.9118    0.9490       102
+        shikra_tachyspiza_badia     0.9753    0.9634    0.9693        82
+         short_toed_snake_eagle     0.9107    0.9273    0.9189        55
+                   steppe_eagle     0.9306    0.9437    0.9371        71
+             white_eyed_buzzard     0.8987    0.9342    0.9161        76
+      white_throated_kingfisher     0.9697    0.9796    0.9746        98
+
+                       accuracy                         0.9507      1806
+                      macro avg     0.9415    0.9404    0.9403      1806
+                   weighted avg     0.9510    0.9507    0.9503      1806
